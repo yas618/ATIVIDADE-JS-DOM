@@ -1,0 +1,306 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* Reset do CSS */
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+    body {
+        font-family: 'Poppins', sans-serif;
+        background-color: #fff0f7;
+        color:#1e968c;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+        transition: backgraound-color 0.6s, color 0.6s;
+    }
+
+body.claro {
+    background-color: #f2f2f2;
+    color: #222;
+}
+
+body.escuro {
+    background-color: #121212;
+    color: #f2f2f2;
+}
+
+h1, p {
+    text-align: center;
+}
+
+    header {
+        padding: 2rem 1rem;
+        background: linear-gradient(90deg, #17c5c5, #17c5c5);
+        color:aqua;
+        border-bottom:2px solid ffb6c1; 
+        box-shadow: 0 2px 10px rgba(56, 85, 97, 0.1);
+    }
+
+
+
+main {
+    flex: 1;
+    font-family: "Poppins", sans-serif;
+    padding: 48px 38px;
+    width: 100%;
+    
+}
+
+    .minha-foto {
+        width: 190px;
+        height: 190px;
+        border-radius: 50%; 
+        object-fit: cover;
+        border: 3px solid #65a79c;
+    
+    }
+
+.about-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(40, 193, 204);
+    width: 80%;
+    margin: 40px auto;
+    padding: 40px;
+    border-radius: 40px;
+    text-align: center;
+    gap: 16px; /* Espaçamento entre os itens */
+}
+
+#titulo-sobre-mim {
+    font-size: 40px;
+    font-family: "Poppins", sans-serif;
+    margin-bottom: 20px;
+    color: #141313;
+    border-bottom: 4px solid floralwhite;
+    padding: 0px 400px;
+
+}
+
+.texto-sobre-mim {
+    font-size: 22px;
+    font-family: "Poppins", sans-serif;
+    color: #0e0d0d;
+    line-height: 1.6;
+    max-width: 700px;
+}
+
+
+.texto-sobre-mim {
+    font-size: 30px;
+    font-family: "Poppins", sans-serif;
+    background-color: rgba(62, 113, 146, 0);
+    padding: 12px;
+    width: 80%;
+    margin: 0 auto;        /* centraliza o bloco horizontalmente */
+    text-align: center;     /* centraliza o texto dentro do bloco */
+}
+
+
+hobbies {
+    display: block;
+    background-color: rgb(40, 193, 204);
+    width: 80%;
+    margin: 0 auto;
+    padding: 40px;
+    font-size: xx-large;
+    border-radius: 40px;
+}
+
+ul {
+    list-style: none;
+    font-size: medium;
+    margin-top: 60px;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    border-radius: 200px;
+    justify-content: center;
+}
+
+li {
+    background-color: rgb(34, 130, 160);
+    padding: 12px;
+    border-left: 4px solid rgb(0, 0, 0);
+    font-size: 16px;
+    min-width: 250px;
+    color: azure;
+    text-align: center;
+}
+
+li:hover {
+    background-color: beige;
+    transform: translateX(5px);
+    transition: all 0.3s ease;
+}
+
+h1 {
+    color: rgb(213, 224, 230);
+}
+
+contact {
+    display: block;
+    background-color:rgb(40, 193, 204);
+    width: 80%;
+    margin: 0 auto;
+    padding: 40px;
+    font-size: xx-large;
+    border-radius: 40px;
+    align-items: center;
+    margin-top: 20px;
+}
+
+contact h6 {
+    margin-bottom: 8px;
+    font-size: 30px;
+    text-align: center;
+}
+
+contact h2 {
+    margin-bottom: 8px;
+    font-size: 30px;
+    text-align: center;
+}
+
+contact p {
+    font-size: 22px;
+    text-align: center;
+}
+
+contact button {
+    color: rgb(40, 193, 204);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    margin: 0 0.5rem;
+    border: 2px solid rgb(40, 193, 204);
+    border-radius: 25px;
+    display: inline-block;
+}
+
+contact a:hover {
+    background-color: blue;
+    color: azure;
+    transform: translateY(-2px);
+}
+
+footer {
+    background-color: rgb(39, 39, 39);
+    color: azure;
+    text-align: center;
+    padding: 2rem;
+    width: 100%;
+}
+
+footer p {
+    font-size: 1rem;
+    text-align: center;
+    border-width: 20px;
+}
+
+
+@media (max-width: 1024px) {
+    header {
+        font-size: x-large;
+        padding: 40px;
+    }
+
+    #titulo-sobre-mim,
+    .texto-sobre-mim,
+    about-section,
+    hobbies,
+    contact {
+        width: 90%;
+    }
+
+    ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    li {
+        min-width: unset;
+        width: 80%;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        font-size: large;
+        padding: 30px;
+    }
+
+    #titulo-sobre-mim {
+        font-size: 28px;
+    }
+
+    .texto-sobre-mim {
+        font-size: 20px;
+    }
+
+    contact h2 {
+        font-size: 24px;
+    }
+
+    contact p {
+        font-size: 18px;
+    }
+
+    contact a {
+        display: block;
+        margin: 10px auto;
+        width: fit-content;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        font-size: medium;
+        padding: 15px;
+        text-align: center;
+    }
+
+    #titulo-sobre-mim {
+        font-size: 26px;
+        margin-top: 20px;
+    }
+
+    .texto-sobre-mim {
+        font-size: 16px;
+    }
+
+    about-section,
+    hobbies,
+    contact {
+        width: 95%;
+        padding: 15px;
+    }
+
+    ul {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    li {
+        font-size: 14px;
+        width: 100%;
+        text-align: left;
+    }
+
+    contact a {
+        font-size: 14px;
+        padding: 0.5rem;
+    }
+
+    footer p {
+        font-size: 0.9rem;
+    }
+}
